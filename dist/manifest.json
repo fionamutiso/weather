@@ -1,0 +1,18 @@
+{
+  "name": "Aurora — Weather",
+  "short_name": "Aurora",
+  "description": "Immersive weather experiences, beautifully rendered.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030308",
+  "theme_color": "#030308",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/aurora-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
